@@ -1,0 +1,19 @@
+{
+  "@@locale": "en",
+  "appTitle": "Smart Home",
+  "devices": "Devices",
+  "rooms": "Rooms",
+  "settings": "Settings",
+  "language": "Language",
+  "connectHub": "Connect to hub",
+  "hubAddress": "Hub address",
+  "accessToken": "Access token",
+  "connect": "Connect",
+  "noDevices": "No devices yet",
+  "offline": "Offline",
+  "on": "On",
+  "off": "Off",
+  "noRoom": "No room",
+  "deviceCount": "{count, plural, =0{No devices} =1{1 device} other{{count} devices}}",
+  "@deviceCount": {"placeholders": {"count": {"type": "int"}}}
+}
