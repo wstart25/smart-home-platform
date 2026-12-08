@@ -1,0 +1,6 @@
+{
+  "config": {
+    "step": {"user": {"title": "Smart Hub", "description": "تفعيل الـ API الموحد للأجهزة عشان ابلكيشن السمارت هوم."}},
+    "abort": {"already_configured": "Smart Hub متفعل بالفعل."}
+  }
+}

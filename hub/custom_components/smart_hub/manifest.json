@@ -1,0 +1,12 @@
+{
+  "domain": "smart_hub",
+  "name": "Smart Hub",
+  "codeowners": ["@wstart25"],
+  "config_flow": true,
+  "dependencies": ["websocket_api"],
+  "documentation": "https://github.com/wstart25/smart-home-platform",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "requirements": [],
+  "version": "0.1.0"
+}
